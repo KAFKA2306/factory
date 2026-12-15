@@ -1,13 +1,13 @@
 {
-  "retrieved_at": "2026-12-08T06:13:30.397829+00:00",
+  "retrieved_at": "2026-12-15T14:20:22.898793+00:00",
   "schema_version": 1,
   "sources": [
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/9ebb269b6937d06270f002ddd6f94bcb42fb96428607be326beec5641bcc4f86.html",
+      "evidence_path": "raw/objects/fa9e15308c7de397d17ead835156251e76696fc020f042ef0357d490b5faaf60.html",
       "published_at": "2023-09-19",
       "publisher": "Toyota Motor Corporation",
-      "sha256": "9ebb269b6937d06270f002ddd6f94bcb42fb96428607be326beec5641bcc4f86",
+      "sha256": "fa9e15308c7de397d17ead835156251e76696fc020f042ef0357d490b5faaf60",
       "size_bytes": 34693,
       "source_id": "toyota-monozukuri-2023",
       "source_url": "https://global.toyota/en/newsroom/corporate/39758451.html",
@@ -35,11 +35,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/8615dcdc2fd8efc171cb03d312fedd482f88931f5eed3eead1aaccb88ba0b0ec.html",
+      "evidence_path": "raw/objects/7ea063d88b3eb070f33b6c637a26cbd8ede272132aea257492d8a83e1c8e73f1.html",
       "published_at": "2024-11-25",
       "publisher": "BMW Group",
-      "sha256": "8615dcdc2fd8efc171cb03d312fedd482f88931f5eed3eead1aaccb88ba0b0ec",
-      "size_bytes": 91727,
+      "sha256": "7ea063d88b3eb070f33b6c637a26cbd8ede272132aea257492d8a83e1c8e73f1",
+      "size_bytes": 91685,
       "source_id": "bmw-afw-2024",
       "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0446493EN?forceSitePreference=DESKTOP",
       "verified_markers": [
@@ -52,11 +52,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/e438ae8edaf5c08fc1da1d9678db123ba8f798f1df27820fed81b137d54ccf7c.html",
+      "evidence_path": "raw/objects/a6628801db5845986ed8c9fca2cd8600d7fad88e3195d85e9f882676042451c9.html",
       "published_at": "2025-09-17",
       "publisher": "BMW Group",
-      "sha256": "e438ae8edaf5c08fc1da1d9678db123ba8f798f1df27820fed81b137d54ccf7c",
-      "size_bytes": 466728,
+      "sha256": "a6628801db5845986ed8c9fca2cd8600d7fad88e3195d85e9f882676042451c9",
+      "size_bytes": 466564,
       "source_id": "bmw-debrecen-logistics-2025",
       "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0452702EN/efficient-sustainable-digital%3A-new-bmw-group-plant-debrecen-set-to-begin-series-production-of-the-bmw-ix3-in-late-october",
       "verified_markers": [
@@ -67,11 +67,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/c2943232b6e73d05d07f245390c8ff91cd33592b15b99729c9f8560f0ffb89e8.html",
+      "evidence_path": "raw/objects/2961e024c45aaad8e02f35e3dfc37e3e6b25ce26b4537d5412e46e74573666fc.html",
       "published_at": "2025-06-04",
       "publisher": "BMW Group",
-      "sha256": "c2943232b6e73d05d07f245390c8ff91cd33592b15b99729c9f8560f0ffb89e8",
-      "size_bytes": 69861,
+      "sha256": "2961e024c45aaad8e02f35e3dfc37e3e6b25ce26b4537d5412e46e74573666fc",
+      "size_bytes": 69691,
       "source_id": "bmw-regensburg-afw-2025",
       "source_url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0450566DE?forceSitePreference=DESKTOP",
       "verified_markers": [
@@ -82,11 +82,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/b1d661e5caece96d5a0ca10704ce270929a63b9a659f6f2e180191839dcd2aae.html",
+      "evidence_path": "raw/objects/4ffd37016998d8623b4e2ac6b0f3f4788cb880054eaa7cb88bc281f9ae1c4442.html",
       "published_at": "2026-02-27",
       "publisher": "BMW Group",
-      "sha256": "b1d661e5caece96d5a0ca10704ce270929a63b9a659f6f2e180191839dcd2aae",
-      "size_bytes": 174834,
+      "sha256": "4ffd37016998d8623b4e2ac6b0f3f4788cb880054eaa7cb88bc281f9ae1c4442",
+      "size_bytes": 174692,
       "source_id": "bmw-humanoid-2026",
       "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0455864EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en",
       "verified_markers": [
@@ -100,10 +100,10 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/d0dbe840bfc1aed19c7c2c36c0587f7c47ba1de8b906665f7cb373dac77c9c8a.html",
+      "evidence_path": "raw/objects/848ca3dea48b22c0dd6b511da9d967ce9a5bdd3e08ae40f2d4742abc99482e54.html",
       "published_at": "2026-06-15",
       "publisher": "Hexagon Robotics",
-      "sha256": "d0dbe840bfc1aed19c7c2c36c0587f7c47ba1de8b906665f7cb373dac77c9c8a",
+      "sha256": "848ca3dea48b22c0dd6b511da9d967ce9a5bdd3e08ae40f2d4742abc99482e54",
       "size_bytes": 84850,
       "source_id": "hexagon-aeon-leipzig-2026",
       "source_url": "https://robotics.hexagon.com/new-milestone-with-bmw-group-industrial-humanoid-deployment/",
@@ -115,11 +115,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/fed22d5916ef3256774c271b63afee3a2c6ca306896a17746e5acaece5b5232d.html",
+      "evidence_path": "raw/objects/9b480c3d1708196d131226e18ae5b84e74c798afd47620188d6a5f85cbdf96dd.html",
       "published_at": "2026-04-02",
       "publisher": "BMW Group",
-      "sha256": "fed22d5916ef3256774c271b63afee3a2c6ca306896a17746e5acaece5b5232d",
-      "size_bytes": 333552,
+      "sha256": "9b480c3d1708196d131226e18ae5b84e74c798afd47620188d6a5f85cbdf96dd",
+      "size_bytes": 333511,
       "source_id": "bmw-munich-2026",
       "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0456664EN/the-new-bmw-group-plant-munich%3A-more-efficient-more-flexible-and-more-digital-for-production-of-the-neue-klasse?language=en",
       "verified_markers": [
@@ -130,11 +130,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/5f87990183c35cb01c7a4b05dbf4648d373df233eb84837d988c358233a7245f.html",
+      "evidence_path": "raw/objects/fd15d496a209e429a2c6bef923574e1261beaf90ee84563ba914ded3f95ade78.html",
       "published_at": "2024-02-01",
       "publisher": "BMW Group",
-      "sha256": "5f87990183c35cb01c7a4b05dbf4648d373df233eb84837d988c358233a7245f",
-      "size_bytes": 72572,
+      "sha256": "fd15d496a209e429a2c6bef923574e1261beaf90ee84563ba914ded3f95ade78",
+      "size_bytes": 72566,
       "source_id": "bmw-steyr-2024",
       "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0439491EN/milestone-at-bmw-group-plant-steyr%3A-production-facilities-for-next-gen-electric-drives-completed?showMedia=photo",
       "verified_markers": [
@@ -145,11 +145,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/c240ddb3699363e1aec665d95029c04dfb70a98a727746262165a4cc8844e631.html",
+      "evidence_path": "raw/objects/0442a07d3fedea2c79715e0088e11e34b1487d445ccceab3762c583eda24c71e.html",
       "published_at": "2020-10-14",
       "publisher": "Volkswagen Group",
-      "sha256": "c240ddb3699363e1aec665d95029c04dfb70a98a727746262165a4cc8844e631",
-      "size_bytes": 90817,
+      "sha256": "0442a07d3fedea2c79715e0088e11e34b1487d445ccceab3762c583eda24c71e",
+      "size_bytes": 91449,
       "source_id": "vw-robots-2020",
       "source_url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-invests-in-automation-for-emden-hanover-and-chattanooga-plants-17101",
       "verified_markers": [
@@ -161,11 +161,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/7ffe9a8ec98092611742c665f9614807df57850d82f2f50a94536497fca0e3f9.html",
+      "evidence_path": "raw/objects/40ade212ddf546df192f6823aef56bb917eb2f26c698866b03e5609a9de40ba7.html",
       "published_at": "2025-02-26",
       "publisher": "Hyundai Motor Company",
-      "sha256": "7ffe9a8ec98092611742c665f9614807df57850d82f2f50a94536497fca0e3f9",
-      "size_bytes": 174275,
+      "sha256": "40ade212ddf546df192f6823aef56bb917eb2f26c698866b03e5609a9de40ba7",
+      "size_bytes": 180837,
       "source_id": "hyundai-redcap-2025",
       "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-and-samsung-unveil-breakthrough-private-5g-redcap-technology-for-smart-manufacturing-0000000907",
       "verified_markers": [
@@ -176,11 +176,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/49f5f37a28b4ce05bda0be27f1c91a8d522df7cb50a3dc3323c878238269b9e5.html",
+      "evidence_path": "raw/objects/ca3ea23c06e53a4c39faf2fa9e3b846f712d3aec72c6ecc8530ece018195875d.html",
       "published_at": "2023-11-21",
       "publisher": "Hyundai Motor Group",
-      "sha256": "49f5f37a28b4ce05bda0be27f1c91a8d522df7cb50a3dc3323c878238269b9e5",
-      "size_bytes": 461350,
+      "sha256": "ca3ea23c06e53a4c39faf2fa9e3b846f712d3aec72c6ecc8530ece018195875d",
+      "size_bytes": 467912,
       "source_id": "hyundai-hmgics-2023",
       "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/new-hyundai-motor-group-innovation-center-singapore-set-to-transform-production%2C-r%26d-and-customer-experience-0000000363",
       "verified_markers": [
@@ -191,11 +191,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/a98f6461503c484d3332954f4c56433004379810e9ca51c2cd3646721ff515fa.html",
+      "evidence_path": "raw/objects/8ab6864d4e849dd688db2b9e72acae8b92534d001732e76c53cc338243a606d9.html",
       "published_at": "2023-11-13",
       "publisher": "Hyundai Motor Company",
-      "sha256": "a98f6461503c484d3332954f4c56433004379810e9ca51c2cd3646721ff515fa",
-      "size_bytes": 384285,
+      "sha256": "8ab6864d4e849dd688db2b9e72acae8b92534d001732e76c53cc338243a606d9",
+      "size_bytes": 391077,
       "source_id": "hyundai-ulsan-ev-2023",
       "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000353",
       "verified_markers": [
@@ -206,11 +206,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/868c976fd14da566dfc0c6b6a19ad9a75d9febb5896ee5ad851a69766547415c.html",
+      "evidence_path": "raw/objects/6a88637c9c7c0a50fa490897b2e4889d1ba1c264375603d92ca57ea32e9c7b80.html",
       "published_at": "2020-09-02",
       "publisher": "Mercedes-Benz",
-      "sha256": "868c976fd14da566dfc0c6b6a19ad9a75d9febb5896ee5ad851a69766547415c",
-      "size_bytes": 145036,
+      "sha256": "6a88637c9c7c0a50fa490897b2e4889d1ba1c264375603d92ca57ea32e9c7b80",
+      "size_bytes": 144901,
       "source_id": "mercedes-factory56-2026",
       "source_url": "https://media.mercedes-benz.be/de/feierliche-eroeffnung-der-factory-56-und-produktionsstart-der-neuen-mercedes-benz-s-klasse/",
       "verified_markers": [
@@ -221,11 +221,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/6472ca32731dfc4f7b1b11b083afbc2b3a1610d9fcfd0d9617a6ea3c2a556ff7.html",
+      "evidence_path": "raw/objects/cd82aba8bfb875df7b978858eaeb05f18aa2a31a17051826c8b49c18f89b9b7b.html",
       "published_at": "2026-05-05",
       "publisher": "General Motors",
-      "sha256": "6472ca32731dfc4f7b1b11b083afbc2b3a1610d9fcfd0d9617a6ea3c2a556ff7",
-      "size_bytes": 73227,
+      "sha256": "cd82aba8bfb875df7b978858eaeb05f18aa2a31a17051826c8b49c18f89b9b7b",
+      "size_bytes": 73221,
       "source_id": "gm-smart-tools-2026",
       "source_url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2026/may/0505-smarterAItoolsbuildvehicles.html",
       "verified_markers": [
@@ -237,11 +237,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/1d93d076f2d8c3f4c200303f97bee924efb3e29368f67558730e04eeb4177469.html",
+      "evidence_path": "raw/objects/f62ce8d04b1e6a02e912fba7f5bccada3725aa7ded94333e3c201e1ba0726711.html",
       "published_at": "2026-03-04",
       "publisher": "Siemens AG",
-      "sha256": "1d93d076f2d8c3f4c200303f97bee924efb3e29368f67558730e04eeb4177469",
-      "size_bytes": 79409,
+      "sha256": "f62ce8d04b1e6a02e912fba7f5bccada3725aa7ded94333e3c201e1ba0726711",
+      "size_bytes": 79426,
       "source_id": "siemens-amberg-2026",
       "source_url": "https://press.siemens.com/global/en/pressrelease/siemens-invest-over-eu200-million-build-factory-future-amberg-germany",
       "verified_markers": [
@@ -252,10 +252,10 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/bce0d98bc7ae4ea503e252d6e3e1192ae3fd6e55e8490a10bd61994887db9a77.html",
+      "evidence_path": "raw/objects/e2ac91a3240cbb186b74eeedd922cf2331302ab89b573392173a15cbbb42bde8.html",
       "published_at": "2019-11-20",
       "publisher": "Siemens France",
-      "sha256": "bce0d98bc7ae4ea503e252d6e3e1192ae3fd6e55e8490a10bd61994887db9a77",
+      "sha256": "e2ac91a3240cbb186b74eeedd922cf2331302ab89b573392173a15cbbb42bde8",
       "size_bytes": 67800,
       "source_id": "siemens-haguenau-2019",
       "source_url": "https://press.siemens.com/fr/fr/communiquedepresse/siemens-obtient-le-label-vitrines-industrie-du-futur",
@@ -267,11 +267,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/c23638ed87edec71e4e9ff5af75521646b6696343f88f3d13ca4d7614b952ba0.html",
+      "evidence_path": "raw/objects/960dd0563c4f293ecf90c15b8b9787c6c073d52dc72639b3c81feee4a47e018d.html",
       "published_at": "2020-11-26",
       "publisher": "Robert Bosch GmbH",
-      "sha256": "c23638ed87edec71e4e9ff5af75521646b6696343f88f3d13ca4d7614b952ba0",
-      "size_bytes": 83693,
+      "sha256": "960dd0563c4f293ecf90c15b8b9787c6c073d52dc72639b3c81feee4a47e018d",
+      "size_bytes": 83738,
       "source_id": "bosch-feuerbach-2020",
       "source_url": "https://www.bosch-presse.de/pressportal/de/en/bosch-puts-first-5g-campus-network-into-operation-221632.html",
       "verified_markers": [
@@ -339,11 +339,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/99ca53218e1e9309af33229108f8919941c915cdc499ad08c863d4d936c140ee.html",
+      "evidence_path": "raw/objects/4cee4e2e310851ad1069dd7ff420e0cc3569801012623f308ba38b5eb6a9b19c.html",
       "published_at": "2025-11-17",
       "publisher": "Panasonic Holdings Corporation",
-      "sha256": "99ca53218e1e9309af33229108f8919941c915cdc499ad08c863d4d936c140ee",
-      "size_bytes": 140494,
+      "sha256": "4cee4e2e310851ad1069dd7ff420e0cc3569801012623f308ba38b5eb6a9b19c",
+      "size_bytes": 140246,
       "source_id": "panasonic-kansas-2025",
       "source_url": "https://news.panasonic.com/global/stories/18073",
       "verified_markers": [
@@ -354,11 +354,11 @@
     },
     {
       "content_type": "text/html",
-      "evidence_path": "raw/objects/99b3903117b05f2b6586dbefe633459f124791b2de12d416e1a4f5727c5ca48f.html",
+      "evidence_path": "raw/objects/0da09ceb7110f2a86a2ec59af5f6013a9cbc0f0c03b6dcd00b806a632da88315.html",
       "published_at": "2021-10-04",
       "publisher": "Panasonic Cycle Technology Co., Ltd.",
-      "sha256": "99b3903117b05f2b6586dbefe633459f124791b2de12d416e1a4f5727c5ca48f",
-      "size_bytes": 136445,
+      "sha256": "0da09ceb7110f2a86a2ec59af5f6013a9cbc0f0c03b6dcd00b806a632da88315",
+      "size_bytes": 136035,
       "source_id": "panasonic-kashiwara-2021",
       "source_url": "https://news.panasonic.com/jp/press/jn211004-1",
       "verified_markers": [
