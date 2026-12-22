@@ -1,0 +1,371 @@
+{
+  "retrieved_at": "2026-12-22T00:57:40.565829+00:00",
+  "schema_version": 1,
+  "sources": [
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/7685e46e1ff5c1b1f2d0f186918e8f49c96cb98d7b9d4eb9e796838de5502b05.html",
+      "published_at": "2023-09-19",
+      "publisher": "Toyota Motor Corporation",
+      "sha256": "7685e46e1ff5c1b1f2d0f186918e8f49c96cb98d7b9d4eb9e796838de5502b05",
+      "size_bytes": 34593,
+      "source_id": "toyota-monozukuri-2023",
+      "source_url": "https://global.toyota/en/newsroom/corporate/39758451.html",
+      "verified_markers": [
+        "Motomachi Plant",
+        "Teiho Plant",
+        "Vehicle Logistics Robot",
+        "digital twin"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/e27468872a219b2a971313b94d78e9d5f54b26dfc649f3f94a5eed6bdcca675a.html",
+      "published_at": "2024-10-11",
+      "publisher": "Honda Motor Co., Ltd.",
+      "sha256": "e27468872a219b2a971313b94d78e9d5f54b26dfc649f3f94a5eed6bdcca675a",
+      "size_bytes": 69948,
+      "source_id": "honda-dongfeng-nev-2024",
+      "source_url": "https://global.honda/en/newsroom/news/2024/c241011eng.html",
+      "verified_markers": [
+        "Dongfeng Honda NEV production plant",
+        "multi-level automated warehouse",
+        "automation of parts logistics"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/6721ef3d7740edaaac3f7400231bdb0211f631e2b1dce998ff14a99862526ad6.html",
+      "published_at": "2024-11-25",
+      "publisher": "BMW Group",
+      "sha256": "6721ef3d7740edaaac3f7400231bdb0211f631e2b1dce998ff14a99862526ad6",
+      "size_bytes": 91757,
+      "source_id": "bmw-afw-2024",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0446493EN?forceSitePreference=DESKTOP",
+      "verified_markers": [
+        "Dingolfing",
+        "Leipzig",
+        "Regensburg",
+        "Oxford",
+        "Debrecen"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/942c81c53c9ab1c040d6e18784580cd15ec454a6d391917ad4ba2be4adc6cfd2.html",
+      "published_at": "2025-09-17",
+      "publisher": "BMW Group",
+      "sha256": "942c81c53c9ab1c040d6e18784580cd15ec454a6d391917ad4ba2be4adc6cfd2",
+      "size_bytes": 466635,
+      "source_id": "bmw-debrecen-logistics-2025",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0452702EN/efficient-sustainable-digital%3A-new-bmw-group-plant-debrecen-set-to-begin-series-production-of-the-bmw-ix3-in-late-october",
+      "verified_markers": [
+        "Plant Debrecen",
+        "autonomous tugger trains",
+        "Smart Transport Robots"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/b1d45c4084a9b057ce3f3e4ecc0e3dc64a1191e6ade369d15c769eb2bf76f6d7.html",
+      "published_at": "2025-06-04",
+      "publisher": "BMW Group",
+      "sha256": "b1d45c4084a9b057ce3f3e4ecc0e3dc64a1191e6ade369d15c769eb2bf76f6d7",
+      "size_bytes": 69903,
+      "source_id": "bmw-regensburg-afw-2025",
+      "source_url": "https://www.press.bmwgroup.com/deutschland/article/detail/T0450566DE?forceSitePreference=DESKTOP",
+      "verified_markers": [
+        "Werk Regensburg",
+        "Seit Jahresbeginn",
+        "fahrerlos"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/e741d793bd9642fdf4a97cadb293bbb109aab198d39dae56d78481836ac722cb.html",
+      "published_at": "2026-02-27",
+      "publisher": "BMW Group",
+      "sha256": "e741d793bd9642fdf4a97cadb293bbb109aab198d39dae56d78481836ac722cb",
+      "size_bytes": 174763,
+      "source_id": "bmw-humanoid-2026",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0455864EN/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time?language=en",
+      "verified_markers": [
+        "Plant Leipzig",
+        "AEON",
+        "initial test deployment",
+        "Plant Spartanburg",
+        "Figure 02",
+        "30,000 BMW X3"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/ef8a9847bebde06ea57b410b3585f556bc9486e2c8ff234773347cc9e11d88c5.html",
+      "published_at": "2026-06-15",
+      "publisher": "Hexagon Robotics",
+      "sha256": "ef8a9847bebde06ea57b410b3585f556bc9486e2c8ff234773347cc9e11d88c5",
+      "size_bytes": 84856,
+      "source_id": "hexagon-aeon-leipzig-2026",
+      "source_url": "https://robotics.hexagon.com/new-milestone-with-bmw-group-industrial-humanoid-deployment/",
+      "verified_markers": [
+        "BMW Group Plant Leipzig",
+        "production tasks",
+        "increasing autonomy"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/b0935e6e91e90e33a49b75405895a673af7295ff737a602f55c52383f6f9a2bd.html",
+      "published_at": "2026-04-02",
+      "publisher": "BMW Group",
+      "sha256": "b0935e6e91e90e33a49b75405895a673af7295ff737a602f55c52383f6f9a2bd",
+      "size_bytes": 333575,
+      "source_id": "bmw-munich-2026",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0456664EN/the-new-bmw-group-plant-munich%3A-more-efficient-more-flexible-and-more-digital-for-production-of-the-neue-klasse?language=en",
+      "verified_markers": [
+        "Plant Munich",
+        "800 new industrial robots",
+        "automation rate of around 98 per cent"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/d40f03bb77700b6ba6dfe816c013d1c204605791571e9366e91b3bce131b0ce9.html",
+      "published_at": "2024-02-01",
+      "publisher": "BMW Group",
+      "sha256": "d40f03bb77700b6ba6dfe816c013d1c204605791571e9366e91b3bce131b0ce9",
+      "size_bytes": 72602,
+      "source_id": "bmw-steyr-2024",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0439491EN/milestone-at-bmw-group-plant-steyr%3A-production-facilities-for-next-gen-electric-drives-completed?showMedia=photo",
+      "verified_markers": [
+        "Plant Steyr",
+        "300 items of plant and equipment",
+        "four robots"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/a2168f38819e5e74a138abd8ee5e31c84bf1f1edd9b42e0a38dea3b693bcafe0.html",
+      "published_at": "2020-10-14",
+      "publisher": "Volkswagen Group",
+      "sha256": "a2168f38819e5e74a138abd8ee5e31c84bf1f1edd9b42e0a38dea3b693bcafe0",
+      "size_bytes": 91449,
+      "source_id": "vw-robots-2020",
+      "source_url": "https://www.volkswagen-group.com/en/press-releases/volkswagen-group-invests-in-automation-for-emden-hanover-and-chattanooga-plants-17101",
+      "verified_markers": [
+        "Emden",
+        "Hanover",
+        "Chattanooga",
+        "2,200 new robots"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/c7d1a32012893ca26dd9720549a6c45d9225f0d41f2c1d863a04dad2281cf6d5.html",
+      "published_at": "2025-02-26",
+      "publisher": "Hyundai Motor Company",
+      "sha256": "c7d1a32012893ca26dd9720549a6c45d9225f0d41f2c1d863a04dad2281cf6d5",
+      "size_bytes": 180723,
+      "source_id": "hyundai-redcap-2025",
+      "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-and-samsung-unveil-breakthrough-private-5g-redcap-technology-for-smart-manufacturing-0000000907",
+      "verified_markers": [
+        "Ulsan",
+        "dozens of automated guided vehicles",
+        "over 200 autonomous mobile robots"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/5423581ff036c81162f85be92bf5d079701b957b4a51661cf8611b7f989b05c3.html",
+      "published_at": "2023-11-21",
+      "publisher": "Hyundai Motor Group",
+      "sha256": "5423581ff036c81162f85be92bf5d079701b957b4a51661cf8611b7f989b05c3",
+      "size_bytes": 467761,
+      "source_id": "hyundai-hmgics-2023",
+      "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/new-hyundai-motor-group-innovation-center-singapore-set-to-transform-production%2C-r%26d-and-customer-experience-0000000363",
+      "verified_markers": [
+        "HMGICS",
+        "50 percent of all tasks",
+        "200 robots"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/943ec0af50119949584a8c197469ec5ed0d8d976131e0d85e76be51b18c59d3e.html",
+      "published_at": "2023-11-13",
+      "publisher": "Hyundai Motor Company",
+      "sha256": "943ec0af50119949584a8c197469ec5ed0d8d976131e0d85e76be51b18c59d3e",
+      "size_bytes": 391238,
+      "source_id": "hyundai-ulsan-ev-2023",
+      "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000000353",
+      "verified_markers": [
+        "EV-dedicated plant in Ulsan",
+        "automated parts logistics",
+        "automate assembly facilities"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/74b91d92853536457eeedb06a8751571b11c1b06549f43ccd5f76135fb3b6f0e.html",
+      "published_at": "2020-09-02",
+      "publisher": "Mercedes-Benz",
+      "sha256": "74b91d92853536457eeedb06a8751571b11c1b06549f43ccd5f76135fb3b6f0e",
+      "size_bytes": 144975,
+      "source_id": "mercedes-factory56-2026",
+      "source_url": "https://media.mercedes-benz.be/de/feierliche-eroeffnung-der-factory-56-und-produktionsstart-der-neuen-mercedes-benz-s-klasse/",
+      "verified_markers": [
+        "Factory 56",
+        "400 FTF",
+        "Sindelfingen"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/5a9f79873333e8ef3cab95400cc7e72374e5ea2828100b53098b583c4492f980.html",
+      "published_at": "2026-05-05",
+      "publisher": "General Motors",
+      "sha256": "5a9f79873333e8ef3cab95400cc7e72374e5ea2828100b53098b583c4492f980",
+      "size_bytes": 73219,
+      "source_id": "gm-smart-tools-2026",
+      "source_url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2026/may/0505-smarterAItoolsbuildvehicles.html",
+      "verified_markers": [
+        "Factory ZERO",
+        "Spring Hill",
+        "Flint",
+        "WeldBrAIn"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/fba1ccb1e067164d81f554e44ac72ce610cab074d81e06b86a78748728b4f300.html",
+      "published_at": "2026-03-04",
+      "publisher": "Siemens AG",
+      "sha256": "fba1ccb1e067164d81f554e44ac72ce610cab074d81e06b86a78748728b4f300",
+      "size_bytes": 79375,
+      "source_id": "siemens-amberg-2026",
+      "source_url": "https://press.siemens.com/global/en/pressrelease/siemens-invest-over-eu200-million-build-factory-future-amberg-germany",
+      "verified_markers": [
+        "Amberg",
+        "driverless transport systems",
+        "humanoid robotics"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/9d56723d034bbd62c4b2375f911364dd30216591579a0df1feaf318a1c12148b.html",
+      "published_at": "2019-11-20",
+      "publisher": "Siemens France",
+      "sha256": "9d56723d034bbd62c4b2375f911364dd30216591579a0df1feaf318a1c12148b",
+      "size_bytes": 67749,
+      "source_id": "siemens-haguenau-2019",
+      "source_url": "https://press.siemens.com/fr/fr/communiquedepresse/siemens-obtient-le-label-vitrines-industrie-du-futur",
+      "verified_markers": [
+        "Haguenau",
+        "robots et cobots",
+        "AMR"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/88369798baba1dbfd7c8785d920dea7387ca64395b56507c39a4874b830ba62e.html",
+      "published_at": "2020-11-26",
+      "publisher": "Robert Bosch GmbH",
+      "sha256": "88369798baba1dbfd7c8785d920dea7387ca64395b56507c39a4874b830ba62e",
+      "size_bytes": 83723,
+      "source_id": "bosch-feuerbach-2020",
+      "source_url": "https://www.bosch-presse.de/pressportal/de/en/bosch-puts-first-5g-campus-network-into-operation-221632.html",
+      "verified_markers": [
+        "Stuttgart-Feuerbach",
+        "ActiveShuttle",
+        "autonomous transport systems"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/ac2e2cb07ab495c713be4cc45db4f22e6fdf534c89b2b8ae6c75fe75d55c0a8c.html",
+      "published_at": "2024-02-02",
+      "publisher": "CATL",
+      "sha256": "ac2e2cb07ab495c713be4cc45db4f22e6fdf534c89b2b8ae6c75fe75d55c0a8c",
+      "size_bytes": 48877,
+      "source_id": "catl-ningde-2024",
+      "source_url": "https://www.catl.com/en/news/6209.html",
+      "verified_markers": [
+        "Ningde plant",
+        "digitalization and automation technologies"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/8137c529f11c093cae65865f094fecee4b64351114e97a214fdbfc62968f9495.html",
+      "published_at": "2022-10-11",
+      "publisher": "CATL",
+      "sha256": "8137c529f11c093cae65865f094fecee4b64351114e97a214fdbfc62968f9495",
+      "size_bytes": 51582,
+      "source_id": "catl-yibin-2022",
+      "source_url": "https://www.catl.com/en/news/1030.html",
+      "verified_markers": [
+        "Yibin city",
+        "AI, IoT and flexible automation"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/2a887437816fec03b6e44b521153e3427c8eb1565d54f520b5e95a5d086f06da.html",
+      "published_at": "2023-12-14",
+      "publisher": "CATL",
+      "sha256": "2a887437816fec03b6e44b521153e3427c8eb1565d54f520b5e95a5d086f06da",
+      "size_bytes": 53542,
+      "source_id": "catl-liyang-2023",
+      "source_url": "https://www.catl.com/en/news/6176.html",
+      "verified_markers": [
+        "Liyang plant",
+        "computer vision",
+        "micron-level quality inspection"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/50e0b4e2fe417d0bae17e9b8dac26ec01337480db3f6e9b667664c24c4dcbf84.html",
+      "published_at": "2023-10-29",
+      "publisher": "CATL",
+      "sha256": "50e0b4e2fe417d0bae17e9b8dac26ec01337480db3f6e9b667664c24c4dcbf84",
+      "size_bytes": 50034,
+      "source_id": "catl-guiyang-2023",
+      "source_url": "https://www.catl.com/en/news/6131.html",
+      "verified_markers": [
+        "Guiyang plant",
+        "automation rate of up to 95%"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/357db74368a5e1262568be81f7dcf0bb93597c2b1620cdf133b18e8c5c47cb78.html",
+      "published_at": "2025-11-17",
+      "publisher": "Panasonic Holdings Corporation",
+      "sha256": "357db74368a5e1262568be81f7dcf0bb93597c2b1620cdf133b18e8c5c47cb78",
+      "size_bytes": 139369,
+      "source_id": "panasonic-kansas-2025",
+      "source_url": "https://news.panasonic.com/global/stories/18073",
+      "verified_markers": [
+        "Kansas factory",
+        "smart automation",
+        "20%"
+      ]
+    },
+    {
+      "content_type": "text/html",
+      "evidence_path": "raw/objects/8c6910f3ae4322077854dd1ed5b7aa407a3eb55fe759e3235b7e4d550577b1f1.html",
+      "published_at": "2021-10-04",
+      "publisher": "Panasonic Cycle Technology Co., Ltd.",
+      "sha256": "8c6910f3ae4322077854dd1ed5b7aa407a3eb55fe759e3235b7e4d550577b1f1",
+      "size_bytes": 136124,
+      "source_id": "panasonic-kashiwara-2021",
+      "source_url": "https://news.panasonic.com/jp/press/jn211004-1",
+      "verified_markers": [
+        "柏原工場",
+        "ロボット",
+        "自動溶接"
+      ]
+    }
+  ]
+}
